@@ -1,0 +1,11 @@
+textarea {
+    min-height: 400px;
+}
+
+.whitebox {
+    background: linear-gradient(45deg, rgba(51, 204, 255, 0.93), rgba(0, 255, 153, 0.93));
+
+}
+.greybox {
+    background-color:rgb(117, 115, 111)
+}
